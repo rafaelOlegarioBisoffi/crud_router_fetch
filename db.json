@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "aluno",
+      "password": "123456",
+      "email": "aluno@example.com"
+    },
+    {
+      "id": "2",
+      "username": "demo",
+      "password": "demo123",
+      "email": "demo@example.com"
+    },
+    {
+      "id": "612f",
+      "username": "rafael",
+      "password": "1234",
+      "email": "rafael@gmail.com"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "2",
+      "name": "Maria Santos",
+      "email": "maria@example.com",
+      "phone": "(11) 99876-5432"
+    },
+    {
+      "id": "3",
+      "name": "Pedro Oliveira",
+      "email": "pedro@example.com",
+      "phone": "(11) 97654-3210"
+    }
+  ]
+}
